@@ -1,1 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tariq Mehmood | Interactive Learning Labs</title>
+<meta name="description" content="Interactive learning resources for students and teachers by Tariq Mehmood (TM Bhinder).">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#fbfdff;--grid:#dce8f5;--ink:#14306b;--text:#27324a;--margin:#d6455d;--sheet:#fff;--on:#fff}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#0f2236;--grid:#1c3550;--ink:#cfe3ff;--text:#dbe4f0;--margin:#ff8497;--sheet:#152c44;--on:#0f2236}}
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.6 Lexend,system-ui,sans-serif;color:var(--text);background:var(--paper) linear-gradient(var(--grid) 1px,transparent 1px) 0 0/28px 28px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px)}
+.page{max-width:52rem;margin:auto;padding:3rem 1.25rem}
+h1,h2,h3{color:var(--ink);line-height:1.2}
+h1{font-size:clamp(2rem,7vw,3.4rem);margin:0 0 1rem}
+header{border-left:3px solid var(--margin);padding-left:1.25rem}
+h2{margin:3rem 0 1rem}
+ul{list-style:none;margin:0;padding:0}
+li{background:var(--sheet);border:1px solid var(--grid);border-radius:6px;padding:1.25rem;margin-bottom:1rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+li div{flex:1 1 18rem}
+h3{margin:0}
+p{margin:.4rem 0}
+a{color:var(--ink);text-underline-offset:3px}
+nav{display:flex;gap:1rem;align-items:center}
+.launch{background:var(--ink);color:var(--on);padding:.6rem 1.2rem;border-radius:6px;text-decoration:none;font-weight:600}
+a:focus-visible{outline:3px solid var(--margin);outline-offset:3px}
+</style>
+</head>
+<body>
+<main class="page">
+<header>
+<h1>Don’t just explain a concept. Let students explore it.</h1>
+<p>I’m Tariq Mehmood (TM Bhinder), an educator building interactive learning tools for students and teachers.</p>
+</header>
 
+<h2>Featured projects</h2>
+<ul id="projects"></ul>
+
+</main>
+<script>
+// [title, description, repository name] — edit, add or delete lines here
+const projects = [
+ ["Mathematics Explorer","Interactive mathematics for Grades 5–8.","TM-Bhinder-Mathematics-Explorer-Interactive-Mathematics-Lab-Grades-5-8"],
+ ["Motors & Generators Lab","Explore how motors and generators work.","Motors-Generators-Lab"],
+ ["Maths Lab Hub","Interactive mathematics simulations.","maths-lab-hub"],
+ ["English Tenses Learning Lab","Learn English grammar interactively.","English-Tenses-Learning-Lab"],
+ ["Digital Health & Tech Neck Lab","Build healthy technology habits.","Digital-Health-Tech-Neck-Awareness-Lab"],
+ ["Interactive EdTech Learning Lab","Interactive educational technology resources.","Interactive-EdTech-Learning-Lab"],
+ ["ATH AI Grader","AI-assisted assessment with camera scanning.","ATH-AI-Grader-Camera-Scanner-Edition"]
+];
+document.getElementById("projects").innerHTML = projects.map(([t,d,r]) =>
+ `<li><div><h3>${t}</h3><p>${d}</p></div><nav>
+ <a class="launch" href="https://tariqfnz1-a11y.github.io/${r}/" aria-label="Launch ${t}">Launch</a></nav></li>`).join("");
+</script>
+</body>
+</html>
